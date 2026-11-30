@@ -1,0 +1,4 @@
+# Les sources PureBasic sont gardées octet pour octet : Git ne touche ni à leur BOM, ni à leurs fins de ligne
+# (Windows pour PB-SuperImageCompressor/, Unix pour Experimental/).
+*.pb  -text
+*.pbi -text

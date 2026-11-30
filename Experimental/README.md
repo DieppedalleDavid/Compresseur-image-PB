@@ -25,7 +25,7 @@ L'atelier du projet : c'est là que les nouvelles idées sont essayées, parfois
 
 ## Télécharger
 
-Dans la page **Releases** du dépôt, en pré-version : `PB-SuperImageCompressor Experimental beta 10.9.1.exe`. Windows 64 bits. Le programme n'est pas signé : Windows SmartScreen ou un antivirus peuvent afficher un avertissement.
+Dans la page [**Releases**](https://github.com/DieppedalleDavid/Compresseur-image-PB/releases) du dépôt, en pré-version : `PB-SuperImageCompressor_Experimental_beta_10.9.1.exe`. Windows 64 bits. Le programme n'est pas signé : Windows SmartScreen ou un antivirus peuvent afficher un avertissement.
 
 ## Compiler soi-même
 

@@ -30,7 +30,7 @@ Un fichier JPEG a déjà perdu des détails : compresser ses pixels sans perte d
 
 ### Télécharger
 
-Dans la page **Releases** du dépôt : `PB-SuperImageCompressor.exe` et `PBSIC_Miniatures.dll`, à mettre dans le même dossier. Windows 64 bits seulement.
+Dans la page [**Releases**](https://github.com/DieppedalleDavid/Compresseur-image-PB/releases) du dépôt : `PB-SuperImageCompressor_5.4.zip`, qui contient `PB-SuperImageCompressor.exe` et `PBSIC_Miniatures.dll`. Les deux fichiers doivent rester dans le même dossier. Windows 64 bits seulement.
 
 Les programmes ne sont pas signés : Windows SmartScreen ou un antivirus peuvent afficher un avertissement au premier lancement.
 
